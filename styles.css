@@ -1,0 +1,32 @@
+body {
+  text-decoration: underline;
+  background-image: url(Fondo.jpg);
+  background-repeat: no-repeat;
+  background-size: 2000px;
+}
+
+.encabezado {
+  background-color: rgba(146, 43, 33, 0.9);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.5);
+  margin: 20px;
+}
+.encabezado h1 {
+  background-color: rgb(249, 231, 159);
+  font-family: segeo "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 50px;
+  padding: 20px;
+  text-align: center;
+}
+
+.menu {
+  background-color: rgba(146, 43, 33, 0.9);
+  overflow: hidden;
+}
+
+.menu a {
+  float: left;
+  display: block;
+  background-color: white;
+  text-align: center;
+}
